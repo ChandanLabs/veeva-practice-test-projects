@@ -1,4 +1,4 @@
-package org.example;
+package com.saucedemo.tests;
 
 import junit.framework.Test;
 import junit.framework.TestCase;

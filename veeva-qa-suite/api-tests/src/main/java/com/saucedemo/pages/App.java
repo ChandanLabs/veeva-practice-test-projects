@@ -1,4 +1,4 @@
-package org.example;
+package com.saucedemo.pages;
 
 /**
  * Hello world!
